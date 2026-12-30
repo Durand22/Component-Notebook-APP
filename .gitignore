@@ -1,0 +1,14 @@
+*.db
+*.db-journal
+settings.json
+jlc_categories_cache.json
+*.log
+photos/
+datasheets/
+venv/
+buildenv/
+build/
+dist/
+*.spec
+__pycache__/
+*.exe
